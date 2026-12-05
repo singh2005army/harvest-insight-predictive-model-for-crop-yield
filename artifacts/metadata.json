@@ -1,0 +1,536 @@
+{
+  "best_model": "RandomForest",
+  "holdout_start_year": 2019,
+  "last_training_year": 2020,
+  "metrics": {
+    "RandomForest": {
+      "best_params": {
+        "regressor__regressor__n_estimators": 200,
+        "regressor__regressor__min_samples_leaf": 1,
+        "regressor__regressor__max_depth": 12
+      },
+      "WalkForward_CV": {
+        "RMSE_mean": 3.164664829352039,
+        "MAE_mean": 0.7535036953242008,
+        "R2_mean": 0.9517686470379497,
+        "cv_years": [
+          2016,
+          2017,
+          2018
+        ]
+      },
+      "Holdout_Test": {
+        "RMSE": 3.3382440373161373,
+        "MAE": 0.6916212057011931,
+        "R2": 0.9451332348454247
+      }
+    },
+    "XGBoost": {
+      "best_params": {
+        "regressor__regressor__subsample": 0.8,
+        "regressor__regressor__n_estimators": 300,
+        "regressor__regressor__max_depth": 4,
+        "regressor__regressor__learning_rate": 0.05
+      },
+      "WalkForward_CV": {
+        "RMSE_mean": 3.2049829775155207,
+        "MAE_mean": 0.7997849510506635,
+        "R2_mean": 0.9509687018562666,
+        "cv_years": [
+          2016,
+          2017,
+          2018
+        ]
+      },
+      "Holdout_Test": {
+        "RMSE": 3.492421049397578,
+        "MAE": 0.8038196172330329,
+        "R2": 0.939948150699125
+      }
+    }
+  },
+  "crops": [
+    "Arecanut",
+    "Arhar/Tur",
+    "Bajra",
+    "Banana",
+    "Barley",
+    "Black pepper",
+    "Cardamom",
+    "Cashewnut",
+    "Castor seed",
+    "Coconut",
+    "Coriander",
+    "Cotton(lint)",
+    "Cowpea(Lobia)",
+    "Dry chillies",
+    "Garlic",
+    "Ginger",
+    "Gram",
+    "Groundnut",
+    "Guar seed",
+    "Horse-gram",
+    "Jowar",
+    "Jute",
+    "Khesari",
+    "Linseed",
+    "Maize",
+    "Masoor",
+    "Mesta",
+    "Moong(Green Gram)",
+    "Moth",
+    "Niger seed",
+    "Oilseeds total",
+    "Onion",
+    "Other  Rabi pulses",
+    "Other Cereals",
+    "Other Kharif pulses",
+    "Other Summer Pulses",
+    "Peas & beans (Pulses)",
+    "Potato",
+    "Ragi",
+    "Rapeseed &Mustard",
+    "Rice",
+    "Safflower",
+    "Sannhamp",
+    "Sesamum",
+    "Small millets",
+    "Soyabean",
+    "Sugarcane",
+    "Sunflower",
+    "Sweet potato",
+    "Tapioca",
+    "Tobacco",
+    "Turmeric",
+    "Urad",
+    "Wheat",
+    "other oilseeds"
+  ],
+  "seasons": [
+    "Autumn",
+    "Kharif",
+    "Rabi",
+    "Summer",
+    "Whole Year",
+    "Winter"
+  ],
+  "states": [
+    "Andhra Pradesh",
+    "Arunachal Pradesh",
+    "Assam",
+    "Bihar",
+    "Chhattisgarh",
+    "Delhi",
+    "Goa",
+    "Gujarat",
+    "Haryana",
+    "Himachal Pradesh",
+    "Jammu and Kashmir",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Odisha",
+    "Puducherry",
+    "Punjab",
+    "Sikkim",
+    "Tamil Nadu",
+    "Telangana",
+    "Tripura",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+  ],
+  "crop_benchmarks": {
+    "Arecanut": {
+      "optimal_rainfall": 1027.8,
+      "optimal_N": 78.0,
+      "optimal_P": 42.0,
+      "optimal_K": 25.0,
+      "median_yield": 1.2940584419999999
+    },
+    "Arhar/Tur": {
+      "optimal_rainfall": 1207.03,
+      "optimal_N": 75.0,
+      "optimal_P": 30.0,
+      "optimal_K": 30.0,
+      "median_yield": 0.7785855265
+    },
+    "Bajra": {
+      "optimal_rainfall": 1021.13,
+      "optimal_N": 80.0,
+      "optimal_P": 40.0,
+      "optimal_K": 30.0,
+      "median_yield": 1.0359375
+    },
+    "Banana": {
+      "optimal_rainfall": 994.98,
+      "optimal_N": 76.0,
+      "optimal_P": 38.0,
+      "optimal_K": 28.0,
+      "median_yield": 17.94875
+    },
+    "Barley": {
+      "optimal_rainfall": 930.36,
+      "optimal_N": 120.0,
+      "optimal_P": 45.0,
+      "optimal_K": 35.0,
+      "median_yield": 1.371714286
+    },
+    "Black pepper": {
+      "optimal_rainfall": 1158.125,
+      "optimal_N": 72.0,
+      "optimal_P": 42.0,
+      "optimal_K": 38.0,
+      "median_yield": 0.5171428570000001
+    },
+    "Cardamom": {
+      "optimal_rainfall": 1535.61,
+      "optimal_N": 80.0,
+      "optimal_P": 40.0,
+      "optimal_K": 45.0,
+      "median_yield": 0.07677777799999999
+    },
+    "Cashewnut": {
+      "optimal_rainfall": 1057.94,
+      "optimal_N": 72.0,
+      "optimal_P": 42.0,
+      "optimal_K": 33.0,
+      "median_yield": 0.4625
+    },
+    "Castor seed": {
+      "optimal_rainfall": 962.01,
+      "optimal_N": 75.0,
+      "optimal_P": 38.0,
+      "optimal_K": 28.0,
+      "median_yield": 0.59
+    },
+    "Coconut": {
+      "optimal_rainfall": 1418.45,
+      "optimal_N": 72.0,
+      "optimal_P": 40.0,
+      "optimal_K": 40.0,
+      "median_yield": 104.27338669599956
+    },
+    "Coriander": {
+      "optimal_rainfall": 999.6800000000001,
+      "optimal_N": 85.0,
+      "optimal_P": 45.0,
+      "optimal_K": 25.0,
+      "median_yield": 0.481935484
+    },
+    "Cotton(lint)": {
+      "optimal_rainfall": 1037.84,
+      "optimal_N": 80.0,
+      "optimal_P": 42.0,
+      "optimal_K": 30.0,
+      "median_yield": 1.4283653845
+    },
+    "Cowpea(Lobia)": {
+      "optimal_rainfall": 2243.19,
+      "optimal_N": 54.0,
+      "optimal_P": 16.0,
+      "optimal_K": 34.0,
+      "median_yield": 0.7637499999999999
+    },
+    "Dry chillies": {
+      "optimal_rainfall": 1008.16,
+      "optimal_N": 78.0,
+      "optimal_P": 45.0,
+      "optimal_K": 25.0,
+      "median_yield": 1.012857143
+    },
+    "Garlic": {
+      "optimal_rainfall": 1287.03,
+      "optimal_N": 75.0,
+      "optimal_P": 38.0,
+      "optimal_K": 35.0,
+      "median_yield": 3.3068068965
+    },
+    "Ginger": {
+      "optimal_rainfall": 1235.91,
+      "optimal_N": 72.0,
+      "optimal_P": 38.0,
+      "optimal_K": 30.0,
+      "median_yield": 4.8875
+    },
+    "Gram": {
+      "optimal_rainfall": 1050.69,
+      "optimal_N": 78.0,
+      "optimal_P": 40.0,
+      "optimal_K": 30.0,
+      "median_yield": 0.818733766
+    },
+    "Groundnut": {
+      "optimal_rainfall": 1150.46,
+      "optimal_N": 78.0,
+      "optimal_P": 40.0,
+      "optimal_K": 30.0,
+      "median_yield": 1.195
+    },
+    "Guar seed": {
+      "optimal_rainfall": 1068.865,
+      "optimal_N": 150.0,
+      "optimal_P": 50.0,
+      "optimal_K": 40.0,
+      "median_yield": 0.812419355
+    },
+    "Horse-gram": {
+      "optimal_rainfall": 1096.14,
+      "optimal_N": 80.0,
+      "optimal_P": 30.0,
+      "optimal_K": 30.0,
+      "median_yield": 0.422
+    },
+    "Jowar": {
+      "optimal_rainfall": 994.53,
+      "optimal_N": 75.0,
+      "optimal_P": 42.0,
+      "optimal_K": 25.0,
+      "median_yield": 0.97952381
+    },
+    "Jute": {
+      "optimal_rainfall": 1545.4850000000001,
+      "optimal_N": 85.0,
+      "optimal_P": 35.0,
+      "optimal_K": 41.5,
+      "median_yield": 8.14625
+    },
+    "Khesari": {
+      "optimal_rainfall": 1356.15,
+      "optimal_N": 85.0,
+      "optimal_P": 40.0,
+      "optimal_K": 45.0,
+      "median_yield": 0.792758621
+    },
+    "Linseed": {
+      "optimal_rainfall": 1042.17,
+      "optimal_N": 70.0,
+      "optimal_P": 30.0,
+      "optimal_K": 35.0,
+      "median_yield": 0.4410416665
+    },
+    "Maize": {
+      "optimal_rainfall": 1032.82,
+      "optimal_N": 80.0,
+      "optimal_P": 42.0,
+      "optimal_K": 25.0,
+      "median_yield": 1.955454545
+    },
+    "Masoor": {
+      "optimal_rainfall": 1297.06,
+      "optimal_N": 70.0,
+      "optimal_P": 25.0,
+      "optimal_K": 35.0,
+      "median_yield": 0.705
+    },
+    "Mesta": {
+      "optimal_rainfall": 1356.15,
+      "optimal_N": 85.0,
+      "optimal_P": 40.0,
+      "optimal_K": 35.0,
+      "median_yield": 4.93525
+    },
+    "Moong(Green Gram)": {
+      "optimal_rainfall": 1232.64,
+      "optimal_N": 80.0,
+      "optimal_P": 38.0,
+      "optimal_K": 37.0,
+      "median_yield": 0.5112581700000001
+    },
+    "Moth": {
+      "optimal_rainfall": 903.26,
+      "optimal_N": 77.5,
+      "optimal_P": 38.0,
+      "optimal_K": 41.0,
+      "median_yield": 0.433
+    },
+    "Niger seed": {
+      "optimal_rainfall": 1626.915,
+      "optimal_N": 60.0,
+      "optimal_P": 18.0,
+      "optimal_K": 38.0,
+      "median_yield": 0.35951190499999996
+    },
+    "Oilseeds total": {
+      "optimal_rainfall": 963.5350000000001,
+      "optimal_N": 78.0,
+      "optimal_P": 45.0,
+      "optimal_K": 22.0,
+      "median_yield": 1.115294118
+    },
+    "Onion": {
+      "optimal_rainfall": 945.56,
+      "optimal_N": 78.0,
+      "optimal_P": 45.0,
+      "optimal_K": 28.0,
+      "median_yield": 9.192846154000001
+    },
+    "Other  Rabi pulses": {
+      "optimal_rainfall": 1272.14,
+      "optimal_N": 65.0,
+      "optimal_P": 25.0,
+      "optimal_K": 35.0,
+      "median_yield": 0.740909091
+    },
+    "Other Cereals": {
+      "optimal_rainfall": 1150.46,
+      "optimal_N": 75.0,
+      "optimal_P": 38.0,
+      "optimal_K": 36.0,
+      "median_yield": 0.7785576925
+    },
+    "Other Kharif pulses": {
+      "optimal_rainfall": 1377.8899999999999,
+      "optimal_N": 58.0,
+      "optimal_P": 20.0,
+      "optimal_K": 36.0,
+      "median_yield": 0.6445833335
+    },
+    "Other Summer Pulses": {
+      "optimal_rainfall": 1060.94,
+      "optimal_N": 88.0,
+      "optimal_P": 55.0,
+      "optimal_K": 40.0,
+      "median_yield": 0.6793750000000001
+    },
+    "Peas & beans (Pulses)": {
+      "optimal_rainfall": 1168.99,
+      "optimal_N": 60.0,
+      "optimal_P": 20.0,
+      "optimal_K": 35.0,
+      "median_yield": 0.934444444
+    },
+    "Potato": {
+      "optimal_rainfall": 1036.51,
+      "optimal_N": 80.0,
+      "optimal_P": 40.0,
+      "optimal_K": 30.0,
+      "median_yield": 10.175284090000002
+    },
+    "Ragi": {
+      "optimal_rainfall": 1027.8,
+      "optimal_N": 80.0,
+      "optimal_P": 42.0,
+      "optimal_K": 30.0,
+      "median_yield": 1.0393333335000001
+    },
+    "Rapeseed &Mustard": {
+      "optimal_rainfall": 1004.2950000000001,
+      "optimal_N": 85.0,
+      "optimal_P": 40.0,
+      "optimal_K": 35.0,
+      "median_yield": 0.7381891025
+    },
+    "Rice": {
+      "optimal_rainfall": 1088.08,
+      "optimal_N": 80.0,
+      "optimal_P": 40.0,
+      "optimal_K": 35.0,
+      "median_yield": 2.203636364
+    },
+    "Safflower": {
+      "optimal_rainfall": 1005.78,
+      "optimal_N": 85.0,
+      "optimal_P": 40.0,
+      "optimal_K": 25.0,
+      "median_yield": 0.556666667
+    },
+    "Sannhamp": {
+      "optimal_rainfall": 1479.15,
+      "optimal_N": 85.0,
+      "optimal_P": 40.0,
+      "optimal_K": 45.0,
+      "median_yield": 0.4046190475
+    },
+    "Sesamum": {
+      "optimal_rainfall": 1423.105,
+      "optimal_N": 85.0,
+      "optimal_P": 40.0,
+      "optimal_K": 36.5,
+      "median_yield": 0.438
+    },
+    "Small millets": {
+      "optimal_rainfall": 1344.845,
+      "optimal_N": 77.5,
+      "optimal_P": 24.0,
+      "optimal_K": 35.0,
+      "median_yield": 0.75
+    },
+    "Soyabean": {
+      "optimal_rainfall": 1265.56,
+      "optimal_N": 60.0,
+      "optimal_P": 20.0,
+      "optimal_K": 33.5,
+      "median_yield": 1.008
+    },
+    "Sugarcane": {
+      "optimal_rainfall": 1130.12,
+      "optimal_N": 80.0,
+      "optimal_P": 42.0,
+      "optimal_K": 30.0,
+      "median_yield": 53.15815789
+    },
+    "Sunflower": {
+      "optimal_rainfall": 1037.84,
+      "optimal_N": 85.0,
+      "optimal_P": 40.0,
+      "optimal_K": 35.0,
+      "median_yield": 0.843333333
+    },
+    "Sweet potato": {
+      "optimal_rainfall": 1037.84,
+      "optimal_N": 80.0,
+      "optimal_P": 40.0,
+      "optimal_K": 30.0,
+      "median_yield": 8.512727273
+    },
+    "Tapioca": {
+      "optimal_rainfall": 1242.6950000000002,
+      "optimal_N": 80.0,
+      "optimal_P": 38.0,
+      "optimal_K": 40.0,
+      "median_yield": 11.11777778
+    },
+    "Tobacco": {
+      "optimal_rainfall": 991.2,
+      "optimal_N": 78.0,
+      "optimal_P": 45.0,
+      "optimal_K": 35.0,
+      "median_yield": 1.3938888889999999
+    },
+    "Turmeric": {
+      "optimal_rainfall": 1371.22,
+      "optimal_N": 72.0,
+      "optimal_P": 38.0,
+      "optimal_K": 33.0,
+      "median_yield": 2.015714286
+    },
+    "Urad": {
+      "optimal_rainfall": 1188.78,
+      "optimal_N": 78.0,
+      "optimal_P": 30.0,
+      "optimal_K": 34.5,
+      "median_yield": 0.57
+    },
+    "Wheat": {
+      "optimal_rainfall": 945.42,
+      "optimal_N": 90.0,
+      "optimal_P": 40.0,
+      "optimal_K": 35.0,
+      "median_yield": 1.668461538
+    },
+    "other oilseeds": {
+      "optimal_rainfall": 1138.97,
+      "optimal_N": 78.0,
+      "optimal_P": 45.0,
+      "optimal_K": 35.0,
+      "median_yield": 0.605
+    }
+  }
+}
