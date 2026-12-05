@@ -86,7 +86,7 @@ with tab1:
         st.subheader("Forecast Summary")
         m1, m2, m3, m4 = st.columns(4)
         m1.metric("Predicted Yield (tonnes/ha)", f"{res['predicted_yield']:.3f}")
-        m2.metric("Expected Total Production", f"{res['predicted_production']:.1f}")
+        m2.metric("Expected Total Production(tonnes)", f"{res['predicted_production']:.1f}")
         m3.metric("90% CI Lower", f"{res['ci_lower_90']:.3f}")
         m4.metric("90% CI Upper", f"{res['ci_upper_90']:.3f}")
 
